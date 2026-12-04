@@ -1,6 +1,7 @@
 # Binge Karu Stream
 
-Build a website for our product named "BingeKaro" which is an OTT channel primarily targetting the audience of age group 20+ bachelors and working professionals and 35+ home making ladies and create a logo also which best suits this product. Colours can
+Build a website for our product named "BingeKaro" which is an OTT channel primarily targetting the audience of age group 20+ bachelors and working professionals and 35+ home making ladies Click [here](https://binge-karu-stream.lovable.app/) to access the website.
+
 
 This project was built with [Lovable](https://lovable.dev).
 
